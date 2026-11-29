@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kilometer to Miles</title>
+    <style>
+        body {
+            background-color:  #E6E6FA;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-top: 100px;
+        }
+
+        .container {
+            background-color: white;
+            width: 600px;
+            margin: auto;
+            padding: 10px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 30px grey;
+        }
+
+        label {
+            font-size: medium;
+            display: flex;
+            margin: 10px;
+            text-align: center;
+            font-weight: bold;
+            color: #6A3D9A;
+
+
+
+        }
+        h2{
+            color: #6A3D9A;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            border: 1px solid gray;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color:#8B5CF6;
+            color:  white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+
+        }
+
+        button:hover {
+            background-color: rgb(0, 128, 26);
+
+        }
+
+        h3 {
+            color: green
+        }
+    </style>
+</head>
+
+<body>
+    <h2> Salary Calculator</h2>
+    <div class="container">
+        
+        <label>Hourly Salary</label>
+<input type="number" id="salary" placeholder="Enter hourly salary">
+
+<label>Working Hours Per Week</label>
+<input type="number" id="hours" placeholder="Enter working hours">
+      
+        
+        
+        <button onclick="calculate()">Calculate</button>
+    <h3 id="result"> Hourly:</h3>
+    <h3 id="weekly"> Weekly:</h3>
+    <h3 id="monthly"> Monthly:</h3>
+        
+
+    </div>
+    <script>
+        function calculate() {
+            let hourly= Number(document.getElementById("salary").value)
+             let hours = Number(document.getElementById("hours").value)
+
+          if (
+    document.getElementById("salary").value === "" ||
+    document.getElementById("hours").value === "" ||
+    hourly <= 0 ||
+    hours <= 0
+) {
+                document.getElementById("result").innerHTML="please enter valid input"
+                
+                document.getElementById("weekly").innerHTML=""
+                document.getElementById("monthly").innerHTML=""
+                 return
+            }
+            
+            let weekly=hourly*hours;
+            let monthly=weekly*52/12;
+
+            document.getElementById("result").innerHTML = "hourly : " + hourly.toFixed(2)
+            document.getElementById("weekly").innerHTML = "weekly : " + weekly.toFixed(2)
+            document.getElementById("monthly").innerHTML = "monthly : " + monthly.toFixed(2)
+
+            
+        }
+    </script>
+
+
+</body>
+
+</html>

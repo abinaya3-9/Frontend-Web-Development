@@ -1,110 +1,159 @@
-//parameter without arguments and without return type
-// function hello(){
-//     console.log("Welcome to web page")
-
-// }
-// hello()
-// const answer =function(){
-//     a=10;
-//     b=20;
-//     c=a+b
-//     console.log(c)
-    
-
-// }
-// answer()
-// const add=(number)=>{
-//     a=10 
-//     b=20
-//     console.log(a+b)
-// }
-// add()
+// Function
 
 
-//parameter ,without return value
-// function  add(a,b){
+
+//function
+//  function display(){
+//     console.log("welcome to Function")
+//  }
+//  display()
+
+ //without arguments,without return values
+//  function add(){
 //     a=10
 //     b=20
 //     console.log(a+b)
-// }
+
+//  }
 // add()
+//without arguments ,with return type/value
+// function add()
 
-// const add=function(a,b){
-//     a=10
-//     b=30
-//     console.log(a+b)
-// }
-// add()
-
-// const add=()=>{
-//    a=10
-//     b=30
-//    console.log(a+b)
-// }
-// add()
-
-
-//parameter,return value
-// function  add(a,b){
-//     a=10
+// {
+//     a=20
 //     b=20
 //     return a+b
 // }
 // console.log(add())
 
-// const add=function(a,b)
-// {
+// //with arguments,without return type
+// function add(a,b){
+//     console.log(a+b)
+
+// }
+// add(2,3)
+//with arguments,with return value
+// function add(a,b,c){
+//     return a+b+c
+// }
+// console.log(add(2,3,4))
+
+//function expression -variable expression
+// without arguments.without return type-function expression
+// const add=function(){
 //     a=10
 //     b=20
-//     return a+b }
-//  console.log(add())
+//     console .log(a+b)
 
-// const add=()=>{
+// }
+// add()
+
+// without arguments ,with return type-function expression
+// const add=function(){
 //     a=10
-//    b=20
-//     return a+b }
-//  console.log(add())
+//     b=20
+//     return a+b
+// }
+// console.log(add())
+// // //with arguments,without return type-function expression
+// const add=function(a,b,c){
+//     console.log(a+b+c)
+// }
+// add(20,30,60)
+//with arguments,with return value-function expression
+// const add=function(a,b){
+//     return a+b
+// }
+// console.log(add(20,30))
 
-//square number
-// const answer=n=>
-//      n*n
-    
-// console.log(answer(5))
+//Arrow function
+// without arguments.without return type
+// const add=()=>{
+//     a=10,b=20
+//     console.log(a+b)
+// }
+// add()
+// without arguments.with return type
+// const add=()=>{
+//     a=10,b=30
+//     return a+b
+// }
+// console.log(add())
+//with arguments.without return type
 
-//positive or negative
-// const number=n=>{
-//     if(number>0){
-//         console.log("postive")
+//     const add=(a,b,c)=>{
+        
+//         console.log(a+b+c)
 //     }
-//     else if(number<0){
+
+// add(2,3,4)
+// // with arguments,without return type
+// const add= (tamil,english,maths,science,social)=>{
+//     return tamil+english+maths+science+social
+// } 
+// console.log(add(23,45,67,34,56))
+
+
+//square -arrow function
+// const square=(n)=>
+// {
+//     return n*n
+// }
+// console.log(square(20))
+
+// square -function
+// function  square(n){
+//     console.log(n*n)
+// }
+// square(25)
+
+//cube- arrow function
+// const cube=()=>
+// {
+//     n=5
+//     return n*n*n
+// }
+// console.log(cube())
+
+// number is positive or negative-arrow function
+// const number=(n)=>{
+//     if(n>0){
+//         console.log("positive")
+//     }
+//     else if(n<0){
 //         console.log("negative")
 
 //     }
 //     else{
 //         console.log("zero")
 //     }
+
 // }
-// number(0)
+// number(28)
+// number is positive or negative-function
+//  function number(n){
+//     if(n>0){
+//         console.log("positive")
+//     }
+//     else if(n<0){
+//         console.log("negative")
+
+//     }
+//     else{
+//         console.log("zero")
+//     }
+
+// }
+// number(28)
+// number(16)
 
 //default parameter
 
-// function greet(name){
-//     console.log("postive",name)
+// function display(name="hello"){
+//     console.log(name,"world")
+
 // }
-// greet("hello")
-
-// const cube=n=>{
-//      return n*n*n}
-//      console.log(cube(5))
-     
-const add=function(a,b){
-    return a+b
-}
-console.log(add(5,6))
-
-
-
-
+// display()
 
 
 
